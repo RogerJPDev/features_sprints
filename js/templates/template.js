@@ -41,4 +41,19 @@ export const footer = `
     </footer> `
     ;
 
-    
+export const weatherWidget = `
+  <section class="weather-bar" aria-label="El tiempo">
+    <article class="weather-card" id="weather-widget" aria-live="polite">
+      <div class="weather-now">
+        <img class="weather-icon" id="weather-icon" alt="">
+        <div>
+          <p class="weather-temp" id="weather-temp">--°</p>
+          <p class="weather-city" id="weather-city">Cargando…</p>
+        </div>
+      </div>
+      <p class="weather-condition" id="weather-condition"></p>
+      <ul class="weather-forecast" id="weather-forecast"></ul>
+      <p class="weather-status" id="weather-status"></p>
+    </article>
+  </section>
+`;
