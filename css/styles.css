@@ -798,6 +798,84 @@ body.dark .icon-moon { display: block; }
   display: none; /* takes no space when there's no error */
 }
 
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: var(--space-md);
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-xs);
+  padding: var(--space-md);
+  background-color: var(--white);
+  border: var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.project-card:hover {
+  transform: translate(-8px, -8px);
+  box-shadow: var(--shadow-xl);
+}
+
+.project-title {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-bold);
+  color: var(--gray-900);
+}
+
+.project-description {
+  font-size: var(--fs-md);
+  color: var(--gray-700);
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-top: auto; /* pushes the buttons to the bottom of the card */
+  padding-top: var(--space-xs);
+}
+
+.project-btn {
+  padding: var(--btn-padding);
+  border: 2px solid var(--primary);
+  border-radius: var(--radius-md);
+  background-color: var(--primary);
+  color: var(--white);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  text-decoration: none;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.project-btn:hover {
+  background-color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.project-btn--secondary {
+  background-color: transparent;
+  color: var(--primary);
+}
+
+.project-btn--secondary:hover {
+  background-color: var(--highlight);
+  border-color: var(--primary);
+}
+
+@media (max-width: 768px) {
+  .project-btn {
+    flex: 1;
+    text-align: center; /* buttons share the full width on mobile */
+  }
+}
+
+
 /* Mobile: same breakpoint as your hamburger menu */
 @media (max-width: 1200px) {
   .weather-bar {
@@ -820,6 +898,8 @@ body.dark .icon-moon { display: block; }
     width: 100%;
   }
 }
+
+
 
 body.dark .encabezado,
 body.dark .pieDePagina,
@@ -982,6 +1062,38 @@ body.dark .weather-forecast {
 
 body.dark .forecast-day:hover {
   background-color: var(--gray-900);
+}
+
+body.dark .project-card {
+  background-color: var(--secondary);
+  border-color: var(--gray-700);
+}
+
+body.dark .project-card:hover {
+  border-color: var(--accent);
+}
+
+body.dark .project-title {
+  color: var(--white);
+}
+
+body.dark .project-description {
+  color: var(--gray-300);
+}
+
+body.dark .project-btn {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--secondary);
+}
+
+body.dark .project-btn--secondary {
+  background-color: transparent;
+  color: var(--accent);
+}
+
+body.dark .project-btn--secondary:hover {
+  background-color: rgba(0, 180, 216, 0.15);
 }
 
 

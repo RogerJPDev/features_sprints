@@ -17,37 +17,34 @@
   <main class="principal">
     <h2 class="titulillo">Contacto</h2>
     <p class="textoLargo">¿Tienes alguna pregunta o propuesta? Rellena el formulario y me pondré en contacto contigo lo antes posible.</p>
-    <form class="captureInformation" action= "/captura de datos" method="POST">
-      <fieldset class="datospersonales">
-        <legend>Datos personales</legend>
-        <div class="cajaCampos">
-          <label class="etiquetaDelCampo" for="nombre">Nombre</label>
-          <input class="inputField" type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
-        </div>
-        <div class="cajaCampos">
-          <label class="etiquetaDelCampo" for= "email">Email</label>
-          <input class="inputField" type="email" id="email" name="email" placeholder="tu_email@tuemail.com" required />
-        </div>
-        <div class="cajaCampos">
-          <label class="etiquetaDelCampo" for="asunto">Asunto</label>
-          <input class="inputField" type="text" id="asunto" name="asunto" placeholder="Asunto del mensaje" required />
-        </div>
-        <div  class="cajaCampos">
-          <label class="etiquetaDelCampo" for= "mensaje">Mensaje</label>
-          <textarea class="textBox" id="mensaje" name="mensaje" rows="10" placeholder="Deja tu mensaje aqui..." required></textarea>
-        </div>
-        <button class="submitButton" type="submit">Enviar mensaje</button>
-        <button class="resetButton" type="reset">Borrar campos</button>
-    </fieldset>
-    </form>
-    <section>
-        <p class="firma"> Spread the <span class="corazon" role="img" aria-label="love">❤</span> by Roger </p>
-      </section>
-    </main>
-    <div id="footer"></div>
-      <script type="module" src="js/main.js"></script>
-    
-  </body>
+<form class="captureInformation" action="https://formsubmit.co/rustyruste8@yahoo.es" method="POST">
+
+  <input type="hidden" name="_subject" value="Nuevo mensaje desde CV Portfolio" />
+  <input type="hidden" name="_captcha" value="false" />
+  <input type="hidden" name="_template" value="table" />
+
+  <fieldset class="datospersonales">
+    <legend>Datos personales</legend>
+    <div class="cajaCampos">
+      <label class="etiquetaDelCampo" for="nombre">Nombre</label>
+      <input class="inputField" type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+    </div>
+    <div class="cajaCampos">
+      <label class="etiquetaDelCampo" for="email">Email</label>
+      <input class="inputField" type="email" id="email" name="email" placeholder="tu_email@tuemail.com" required />
+    </div>
+    <div class="cajaCampos">
+      <label class="etiquetaDelCampo" for="asunto">Asunto</label>
+      <input class="inputField" type="text" id="asunto" name="asunto" placeholder="Asunto del mensaje" required />
+    </div>
+    <div class="cajaCampos">
+      <label class="etiquetaDelCampo" for="mensaje">Mensaje</label>
+      <textarea class="textBox" id="mensaje" name="mensaje" rows="10" placeholder="Deja tu mensaje aqui..." required></textarea>
+    </div>
+    <button class="submitButton" type="submit">Enviar mensaje</button>
+    <button class="resetButton" type="reset">Borrar campos</button>
+  </fieldset>
+</form>
 </html>
 
 
